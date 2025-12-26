@@ -1,0 +1,65 @@
+body {
+  font-family: Arial;
+  background: #f5f7fa;
+  padding: 20px;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.loading { color: blue; }
+.error { color: red; }
+
+/* User List */
+.user-list {
+  background: white;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+}
+.user-item {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Product CRUD */
+.product-container {
+  background: white;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+}
+.product-form input {
+  width: 70%;
+  padding: 6px;
+}
+.add-btn { background: green; color: white; }
+.delete-btn { background: red; color: white; }
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* Weather */
+.weather-box {
+  background: white;
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+  max-width: 800px;
+  margin: auto;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
